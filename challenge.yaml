@@ -1,0 +1,7 @@
+slug: hash-length-extension
+title: Hash Length Extension
+category: cryptography
+difficulty: hard
+points: 400
+codec: xorb64
+repo_url: https://github.com/sparflag/hash-length-extension
